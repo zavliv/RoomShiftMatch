@@ -1,0 +1,28 @@
+config_version=5
+
+[application]
+
+config/name="RoomShift Match"
+run/main_scene="res://scenes/splash.tscn"
+config/icon="res://art/icon.svg"
+config/quit_on_go_back=false
+boot_splash/bg_color=Color(1, 0.945, 0.863, 1)
+boot_splash/show_image=false
+config/features=PackedStringArray("4.3", "Mobile")
+
+[autoload]
+
+Game="*res://scripts/game.gd"
+
+[display]
+
+window/size/viewport_width=720
+window/size/viewport_height=1280
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/handheld/orientation=1
+
+[rendering]
+
+renderer/rendering_method="mobile"
+textures/vram_compression/import_etc2_astc=true
